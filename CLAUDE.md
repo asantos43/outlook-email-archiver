@@ -22,8 +22,8 @@ generic wording ("seen live in a group mailbox").
 **Before every commit:** grep the staged diff and the commit message for names from the session
 (`git diff --cached | grep -i -E "<names>"`) and remove any hit.
 
-**If something slipped into history:** tell the user and ask before rewriting it. The agreed fix is to squash into a
-single commit, force-push, and redo the release and tag.
+**If something slipped into history:** tell the user and ask before acting. Force-pushing is not enough: GitHub's
+Activity page keeps the old commits reachable, so the repository has to be recreated.
 
 This repository is public, so anything pushed is published for good. Push after every commit.
 
