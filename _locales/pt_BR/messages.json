@@ -1,0 +1,6 @@
+{
+  "appName": { "message": "Outlook Email Archiver" },
+  "appDescription": { "message": "Arquiva e-mails de grupos do Microsoft 365 e da sua caixa em .eml (com remoção opcional) e importa .eml de volta, pelo Outlook Web." },
+  "actionTitle": { "message": "Outlook Email Archiver (abrir/fechar painel)" },
+  "reloadMenu": { "message": "Recarregar extensão e Outlook" }
+}

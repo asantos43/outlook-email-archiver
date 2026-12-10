@@ -1,0 +1,6 @@
+{
+  "appName": { "message": "Outlook Email Archiver" },
+  "appDescription": { "message": "Archive Microsoft 365 group and mailbox emails as .eml (with optional removal) and import .eml back, from Outlook on the web." },
+  "actionTitle": { "message": "Outlook Email Archiver (open/close panel)" },
+  "reloadMenu": { "message": "Reload extension and Outlook" }
+}
